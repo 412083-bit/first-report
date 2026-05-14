@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>英文單字學習卡片</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>英文單字學習卡片</h1>
+        <nav>
+            <a href="admin.html">管理單字</a>
+        </nav>
+    </header>
+    <main>
+        <div class="book">
+            <div class="page" id="page">
+                <div class="front">
+                    <h2 id="englishWord"></h2>
+                </div>
+                <div class="back">
+                    <div class="word-info">
+                        <h3 id="chineseWord"></h3>
+                        <p id="example"></p>
+                        <p id="etymology"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="controls">
+            <button id="prevBtn">上一單字</button>
+            <span id="wordCounter"></span>
+            <button id="nextBtn">下一單字</button>
+        </div>
+    </main>
+    <footer>
+        <p>&copy; 2026 我的網頁</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

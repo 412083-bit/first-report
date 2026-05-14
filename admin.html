@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>管理單字</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>管理單字</h1>
+        <nav>
+            <a href="index.html">返回學習頁面</a>
+        </nav>
+    </header>
+    <main>
+        <h2>添加新單字</h2>
+        <form id="addWordForm">
+            <label for="english">英文單字：</label>
+            <input type="text" id="english" required><br><br>
+
+            <label for="chinese">中文翻譯：</label>
+            <input type="text" id="chinese" required><br><br>
+
+            <label for="partOfSpeech">詞性：</label>
+            <input type="text" id="partOfSpeech" required><br><br>
+
+            <label for="example">例句：</label>
+            <input type="text" id="example" required><br><br>
+
+            <label for="etymology">字根分析：</label>
+            <input type="text" id="etymology" required><br><br>
+
+            <button type="submit">添加單字</button>
+        </form>
+
+        <h2>現有單字列表</h2>
+        <div id="wordList"></div>
+    </main>
+    <footer>
+        <p>&copy; 2026 我的網頁</p>
+    </footer>
+    <script src="admin.js"></script>
+</body>
+</html>
